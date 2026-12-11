@@ -1,140 +1,93 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=90&duration=4000&pause=1000&color=000000&background=FCEE0A&center=true&vCenter=true&width=1000&height=160&lines=SHREYAS+N;NETRUNNER" alt="Header Typing" />
-</a>
-<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=800&size=26&duration=3000&pause=1000&color=000000&background=FCEE0A&center=true&vCenter=true&width=1000&height=60&lines=BACKEND+ENGINEER;Computer-Vision+%2F+ML+%2F+DL;VIDEO+EDITOR" alt="Subtitle Typing" />
+<img src="assets/matrix-banner.png?v=2" alt="Shreyas N — Netrunner & Matrix Binary Banner" width="100%" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShreyasN707&style=for-the-badge&color=FF003C&labelColor=000000&label=SYS.CONNECTIONS" alt="Profile views" />
+<br/><br/>
+
+# Shreyas N
+
+**Backend Engineering · Computer Vision · Visual Storytelling**
+
+<p>
+  <a href="https://www.linkedin.com/in/shreyas-naik-44717b332">
+    <img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=10B981" alt="LinkedIn" />
+  </a>
   &nbsp;
-  <img src="https://img.shields.io/github/followers/ShreyasN707?style=for-the-badge&color=FF003C&labelColor=000000&label=NETWORK.SIZE" alt="Followers" />
+  <a href="mailto:shreyasnaik81@gmail.com">
+    <img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=10B981" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/shreyas__n?igsh=MW0yZ2trazV4cXZvYw==">
+    <img src="https://img.shields.io/badge/Instagram-111827?style=flat-square&logo=instagram&logoColor=10B981" alt="Instagram" />
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/ShreyasN707?style=flat-square&color=10B981&labelColor=111827&label=Followers" alt="Followers" />
 </p>
 
 </div>
 
-<br/>
+---
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=4000&pause=1000&color=FCEE0A&center=true&vCenter=true&width=500&height=40&lines=WELCOME+STALKER" alt="Title" />
-</div>
+### About
 
-<div align="center">
-<table bgcolor="#FCEE0A" style="border: 4px solid #000000; width: 850px; border-collapse: collapse; background-color: #FCEE0A;">
+<table>
   <tr>
-    <td align="center" width="250" style="padding: 20px;">
-      <img src="https://github.com/ShreyasN707.png" width="180" alt="Avatar" style="border: 4px solid #000000; border-radius: 0;" />
+    <td width="170" align="center" valign="middle">
+      <img src="assets/binary-avatar.svg" alt="Shreyas N Avatar" width="130" />
     </td>
-    <td width="600" style="padding: 20px; font-family: 'Share Tech Mono', 'Courier New', monospace; font-size: 16px;">
-      <h2 style="color: #000000; border-bottom: 4px solid #000000; padding-bottom: 5px; margin-top: 0; font-family: 'Orbitron', 'Courier New', monospace; letter-spacing: -1px;">I am SHREYAS N </h2>
-      <b style="color: #000000;">STUDENT :</b> &nbsp;&nbsp; <b style="color: #000000;">just a student :)</b>
+    <td valign="middle">
+      AIML student building backend , ML systems and learning DEVOPS , with a background in video editing and visual pacing. Most of my spare time goes into pairing real-time vision models with fast, reliable APIs.
       <br/><br/>
-      <b style="color: #000000;"> Trying to do :&nbsp;</b><br/>
-      &nbsp;&nbsp; <b style="color: #000000;">- Backend engineer</b><br/>
-      &nbsp;&nbsp; <b style="color: #000000;">- Computer Vision</b><br/>
-      &nbsp;&nbsp; <b style="color: #000000;">- Visual Storytelling</b><br/>
-      <br/>
-      <b style="color: #000000;"> When i am useless! (when am free time :) ) :&nbsp;</b><br/>
-      <b style="color: #000000;">------- Just fun building cool CV stuff with good backend -------</b>
+      <ul>
+        <li><b>Focus:</b> Backend , DEVOPS , ML  &amp; deep learning, and video editing</li>
+        <li><b>Currently :</b> Trying to fix my life bugs and study something</li>
+        <li><b>Offline:</b> Cutting edits, experimenting with motion, and breaking things locally</li>
+      </ul>
     </td>
   </tr>
 </table>
-</div>
 
-<br/>
+---
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=4000&pause=1000&color=FCEE0A&center=true&vCenter=true&width=500&height=40&lines=TECH_ARSENAL" alt="Title" />
-</div>
+### Tech Stack
 
 <div align="center">
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,cpp,c&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" alt="Python, C++" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,js,fastapi,nodejs&theme=dark" alt="C, JavaScript, FastAPI, Node.js" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,docker&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=express,opencv,pytorch,tensorflow,postgres,mongodb&theme=dark" alt="Express, OpenCV, PyTorch, TensorFlow, PostgreSQL, MongoDB" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,git,github,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=mysql,redis,docker,linux,react,html,css,git&theme=dark" alt="MySQL, Redis, Docker, Linux, React, HTML5, CSS3, Git" />
 </p>
 
 </div>
 
-<br/>
+---
+
+### GitHub Stats
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=4000&pause=1000&color=FCEE0A&center=true&vCenter=true&width=500&height=40&lines=Wanna_know_more? " alt="Title" />
-</div>
 
-<div align="center">
-
-<a href="https://www.linkedin.com/in/shreyas-naik-44717b332">
-  <img src="https://img.shields.io/badge/LinkedIn-FCEE0A?style=for-the-badge&logo=linkedin&logoColor=000000" />
-</a>
-&nbsp;
-<a href="mailto:shreyasnaik81@gmail.com">
-  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FCEE0A&labelColor=FCEE0A" />
-</a>
-&nbsp;
-<a href="https://www.instagram.com/shreyas__n?igsh=MW0yZ2trazV4cXZvYw==">
-  <img src="https://img.shields.io/badge/Instagram-FCEE0A?style=for-the-badge&logo=instagram&logoColor=000000" />
-</a>
+<img src="https://streak-stats.demolab.com/?user=ShreyasN707&background=111827&border=1F2937&stroke=1F2937&ring=10B981&fire=10B981&currStreakNum=E5E7EB&sideNums=E5E7EB&currStreakLabel=10B981&sideLabels=10B981&dates=9CA3AF" alt="GitHub Streak" />
 
 </div>
 
-<br/>
+---
 
-
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=4000&pause=1000&color=FCEE0A&center=true&vCenter=true&width=500&height=40&lines=DASHBOARD" alt="Title" />
-</div>
+### Contribution Grid
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyasN707&bg_color=0d1117&color=FCEE0A&line=FF003C&point=000000&area=true&area_color=0d1117&border_color=FCEE0A&hide_border=false&border_radius=4" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=4000&pause=1000&color=FCEE0A&center=true&vCenter=true&width=500&height=40&lines=Just+a+Thought+[+Vibe+coded+:)+]" alt="Title" />
-</div>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&quote_color=FCEE0A&author_color=ffffff&bg_color=0d1117" />
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=4000&pause=1000&color=FCEE0A&center=true&vCenter=true&width=500&height=40&lines=Snake!!+In+My+GRID..." alt="Title" />
-</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-dark.svg" />
 </picture>
-
-</div>
-
-<br/><br/>
-
-<div align="center">
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=30&duration=4000&pause=1000&color=FF003C&center=true&vCenter=true&width=400&height=50&lines=OK+THIS+IS+THE+END" alt="Title" />
-</div>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=600&size=16&duration=4000&pause=1000&color=8b949e&center=true&vCenter=true&width=600&height=40&lines=CODE.+CODE.+CODE.;CONNECTION+TERMINATED..." alt="Footer Typing" />
-</p>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=75&duration=4000&pause=1000&color=000000&background=FCEE0A&center=true&vCenter=true&width=1000&height=140&lines=SYSTEM.EXIT+(0);OFFLINE" alt="Footer Typing" />
 
 </div>

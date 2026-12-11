@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 340" width="500" height="340">
+  <style>
+    .card {
+      fill: #0d1117;
+      stroke: #30363d;
+      stroke-width: 1;
+      rx: 14px;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+    .sp {
+      fill: transparent;
+    }
+    .b0 {
+      fill: #58a6ff;
+      font-weight: 500;
+      opacity: 0.85;
+    }
+    .b1 {
+      fill: #f0f6fc;
+      font-weight: 700;
+      animation: subtlePulse 3s ease-in-out infinite;
+    }
+    @keyframes subtlePulse {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-color-scheme: light) {
+      .card { fill: #f6f8fa; stroke: #d0d7de; }
+      .b0 { fill: #0969da; opacity: 0.85; }
+      .b1 { fill: #1f2328; }
+    }
+  </style>
+
+  <!-- Clean Minimalist Card -->
+  <rect x="1" y="1" width="498" height="338" class="card" />
+
+  <!-- Binary Avatar -->
+  <g>
+    <text x="40" y="24.0" xml:space="preserve" class="mono"><tspan class="sp">                        </tspan><tspan class="b0">000000</tspan><tspan class="sp">                              </tspan></text>
+    <text x="40" y="37.0" xml:space="preserve" class="mono"><tspan class="sp">                     </tspan><tspan class="b0">0</tspan><tspan class="b1">111</tspan><tspan class="b0">00000</tspan><tspan class="b1">1</tspan><tspan class="b0">000</tspan><tspan class="sp">                          </tspan></text>
+    <text x="40" y="50.0" xml:space="preserve" class="mono"><tspan class="sp">                  </tspan><tspan class="b0">0</tspan><tspan class="b1">11111</tspan><tspan class="b0">000000000</tspan><tspan class="b1">11</tspan><tspan class="b0">0</tspan><tspan class="sp">                        </tspan></text>
+    <text x="40" y="63.0" xml:space="preserve" class="mono"><tspan class="sp">                 </tspan><tspan class="b1">11111</tspan><tspan class="b0">000000000000</tspan><tspan class="b1">11</tspan><tspan class="b0">00</tspan><tspan class="sp">                      </tspan></text>
+    <text x="40" y="76.0" xml:space="preserve" class="mono"><tspan class="sp">                </tspan><tspan class="b1">111111</tspan><tspan class="b0">00000000000</tspan><tspan class="b1">11111</tspan><tspan class="b0">00</tspan><tspan class="sp">                    </tspan></text>
+    <text x="40" y="89.0" xml:space="preserve" class="mono"><tspan class="sp">               </tspan><tspan class="b1">111111</tspan><tspan class="b0">000000000</tspan><tspan class="b1">11</tspan><tspan class="b0">0000</tspan><tspan class="b1">1</tspan><tspan class="b0">00</tspan><tspan class="b1">11</tspan><tspan class="sp">                   </tspan></text>
+    <text x="40" y="102.0" xml:space="preserve" class="mono"><tspan class="sp">              </tspan><tspan class="b1">1111111</tspan><tspan class="b0">00000000</tspan><tspan class="b1">11</tspan><tspan class="b0">0000000</tspan><tspan class="b1">111</tspan><tspan class="b0">0</tspan><tspan class="sp">                  </tspan></text>
+    <text x="40" y="115.0" xml:space="preserve" class="mono"><tspan class="sp">             </tspan><tspan class="b0">0</tspan><tspan class="b1">1111111</tspan><tspan class="b0">0000000000</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">11</tspan><tspan class="b0">000</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">11</tspan><tspan class="sp">                  </tspan></text>
+    <text x="40" y="128.0" xml:space="preserve" class="mono"><tspan class="sp">            </tspan><tspan class="b0">0</tspan><tspan class="b1">11111111</tspan><tspan class="b0">000000000</tspan><tspan class="b1">11</tspan><tspan class="b0">0</tspan><tspan class="b1">111</tspan><tspan class="b0">000</tspan><tspan class="b1">111</tspan><tspan class="b0">0</tspan><tspan class="sp">                 </tspan></text>
+    <text x="40" y="141.0" xml:space="preserve" class="mono"><tspan class="sp">            </tspan><tspan class="b0">0</tspan><tspan class="b1">11111111</tspan><tspan class="b0">0000000000</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1111111111</tspan><tspan class="b0">0</tspan><tspan class="sp">   </tspan><tspan class="b0">000</tspan><tspan class="b1">1111</tspan><tspan class="b0">00000</tspan><tspan class="sp"> </tspan></text>
+    <text x="40" y="154.0" xml:space="preserve" class="mono"><tspan class="sp">            </tspan><tspan class="b0">0</tspan><tspan class="b1">11111111</tspan><tspan class="b0">00000</tspan><tspan class="b1">1</tspan><tspan class="b0">000</tspan><tspan class="b1">11111111111111111111111111111</tspan><tspan class="sp"> </tspan></text>
+    <text x="40" y="167.0" xml:space="preserve" class="mono"><tspan class="sp">            </tspan><tspan class="b0">0</tspan><tspan class="b1">11111111</tspan><tspan class="b0">0000000</tspan><tspan class="b1">1111111111111111111111</tspan><tspan class="b0">000</tspan><tspan class="b1">1111</tspan><tspan class="b0">0</tspan><tspan class="sp">  </tspan></text>
+    <text x="40" y="180.0" xml:space="preserve" class="mono"><tspan class="sp">            </tspan><tspan class="b0">0</tspan><tspan class="b1">111111111</tspan><tspan class="b0">0</tspan><tspan class="b1">11</tspan><tspan class="b0">000</tspan><tspan class="b1">11111111111111111111</tspan><tspan class="b0">00</tspan><tspan class="b1">11111</tspan><tspan class="b0">0</tspan><tspan class="sp">    </tspan></text>
+    <text x="40" y="193.0" xml:space="preserve" class="mono"><tspan class="sp">             </tspan><tspan class="b1">1111111111111111111111111111111111111111</tspan><tspan class="b0">00</tspan><tspan class="sp">     </tspan></text>
+    <text x="40" y="206.0" xml:space="preserve" class="mono"><tspan class="sp">           </tspan><tspan class="b0">00</tspan><tspan class="b1">111111111111111111111111111111111111</tspan><tspan class="b0">0</tspan><tspan class="sp">          </tspan></text>
+    <text x="40" y="219.0" xml:space="preserve" class="mono"><tspan class="sp">      </tspan><tspan class="b0">000</tspan><tspan class="b1">111111111111111111111111111111111</tspan><tspan class="b0">00000</tspan><tspan class="sp">             </tspan></text>
+    <text x="40" y="232.0" xml:space="preserve" class="mono"><tspan class="sp">   </tspan><tspan class="b0">0</tspan><tspan class="b1">111111111111111111111111111111</tspan><tspan class="b0">0000</tspan><tspan class="sp">                      </tspan></text>
+    <text x="40" y="245.0" xml:space="preserve" class="mono"><tspan class="sp">  </tspan><tspan class="b0">0</tspan><tspan class="b1">1111111111111111111111111111</tspan><tspan class="b0">0</tspan><tspan class="sp">                            </tspan></text>
+    <text x="40" y="258.0" xml:space="preserve" class="mono"><tspan class="sp"> </tspan><tspan class="b1">1111111111111111111111111111</tspan><tspan class="b0">0</tspan><tspan class="sp">                              </tspan></text>
+    <text x="40" y="271.0" xml:space="preserve" class="mono"><tspan class="b0">0</tspan><tspan class="b1">11</tspan><tspan class="b0">000</tspan><tspan class="b1">1111111111111111111</tspan><tspan class="b0">000</tspan><tspan class="sp">                                </tspan></text>
+    <text x="40" y="284.0" xml:space="preserve" class="mono"><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">0</tspan><tspan class="b1">1</tspan><tspan class="b0">00</tspan><tspan class="b1">11111111111111111</tspan><tspan class="b0">00</tspan><tspan class="sp">                                   </tspan></text>
+    <text x="40" y="297.0" xml:space="preserve" class="mono"><tspan class="b0">0</tspan><tspan class="b1">11111111111111111111</tspan><tspan class="b0">0</tspan><tspan class="sp">                                      </tspan></text>
+    <text x="40" y="310.0" xml:space="preserve" class="mono"><tspan class="sp">  </tspan><tspan class="b0">0</tspan><tspan class="b1">1111</tspan><tspan class="b0">00</tspan><tspan class="b1">11111111</tspan><tspan class="b0">0</tspan><tspan class="sp">                                          </tspan></text>
+    <text x="40" y="323.0" xml:space="preserve" class="mono"><tspan class="sp">       </tspan><tspan class="b0">0</tspan><tspan class="b1">111</tspan><tspan class="b0">00000</tspan><tspan class="sp">                                            </tspan></text>
+  </g>
+</svg>
