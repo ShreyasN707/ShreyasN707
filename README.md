@@ -90,14 +90,37 @@ Computer science student building backend systems and computer vision pipelines,
 
 ---
 
+### GitHub Stats
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=ShreyasN707&show_icons=true&bg_color=0d1117&title_color=10b981&text_color=9ca3af&icon_color=10b981&border_color=21262d&border_radius=6&hide_rank=false" alt="GitHub Stats" height="175" />
+    </td>
+    <td align="center">
+      <img src="https://streak-stats.demolab.com/?user=ShreyasN707&background=0d1117&border=21262d&stroke=21262d&ring=10b981&fire=10b981&currStreakNum=e5e7eb&sideNums=e5e7eb&currStreakLabel=10b981&sideLabels=9ca3af&dates=6b7280&border_radius=6" alt="GitHub Streak" height="175" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyasN707&layout=compact&bg_color=0d1117&title_color=10b981&text_color=9ca3af&border_color=21262d&border_radius=6" alt="Top Languages" />
+
+</div>
+
+---
+
 ### Activity
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-emerald.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-emerald.svg" />
 </picture>
 
 <br/><br/>
