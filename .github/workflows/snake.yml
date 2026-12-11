@@ -21,8 +21,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=%2310B981&color_dots=%23ebedf0,%23A7F3D0,%2334D399,%2310B981,%23047857&color_bg=%23ffffff
-            dist/github-snake-dark.svg?color_snake=%2310B981&color_dots=%23111827,%23064E3B,%23047857,%23059669,%2310B981&color_bg=%230d1117
+            dist/github-snake.svg?color_snake=%23EC4899&color_dots=%23ebedf0,%23F5D0FE,%23E879F9,%23C084FC,%239333EA&color_bg=%23ffffff
+            dist/github-snake-dark.svg?color_snake=%23EC4899&color_dots=%23161b22,%23581C87,%237E22CE,%23A855F7,%23EC4899&color_bg=%230d1117
 
       - name: Push snake SVGs to the output branch
         uses: peaceiris/actions-gh-pages@v4
