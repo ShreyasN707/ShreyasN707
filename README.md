@@ -36,11 +36,11 @@
       <img src="assets/binary-avatar.svg" alt="Shreyas N Avatar" width="130" />
     </td>
     <td valign="middle">
-      Computer science student building backend systems and computer vision pipelines, with a background in video editing and visual pacing. Most of my spare time goes into pairing real-time vision models with fast, reliable APIs.
+      AIML student building backend , ML systems and learning DEVOPS , with a background in video editing and visual pacing. Most of my spare time goes into pairing real-time vision models with fast, reliable APIs.
       <br/><br/>
       <ul>
-        <li><b>Focus:</b> Backend architecture, computer vision &amp; deep learning, and video editing</li>
-        <li><b>Currently building:</b> Low-latency CV pipelines and backend services</li>
+        <li><b>Focus:</b> Backend , DEVOPS , ML  &amp; deep learning, and video editing</li>
+        <li><b>Currently :</b> Trying to fix my life bugs and study something</li>
         <li><b>Offline:</b> Cutting edits, experimenting with motion, and breaking things locally</li>
       </ul>
     </td>
