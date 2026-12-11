@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/matrix-banner.png" alt="Shreyas N — Netrunner & Matrix Binary Banner" width="100%" />
+<img src="assets/matrix-banner.png?v=2" alt="Shreyas N — Netrunner & Matrix Binary Banner" width="100%" />
 
 <br/><br/>
 
