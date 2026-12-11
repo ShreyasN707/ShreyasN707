@@ -70,6 +70,16 @@
 
 ---
 
+### GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=ShreyasN707&background=111827&border=1F2937&stroke=1F2937&ring=10B981&fire=10B981&currStreakNum=E5E7EB&sideNums=E5E7EB&currStreakLabel=10B981&sideLabels=10B981&dates=9CA3AF" alt="GitHub Streak" />
+
+</div>
+
+---
+
 ### Contribution Grid
 
 <div align="center">
