@@ -101,6 +101,18 @@
 
 ---
 
+### GitHub Stats
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=ShreyasN707&show_icons=true&bg_color=111827&title_color=10B981&icon_color=10B981&text_color=E5E7EB&border_color=1F2937&hide_border=false" alt="ShreyasN707's GitHub stats" />
+&nbsp;
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyasN707&layout=compact&bg_color=111827&title_color=10B981&text_color=E5E7EB&border_color=1F2937&hide_border=false" alt="Top Languages" />
+
+</div>
+
+---
+
 ### Contribution Grid
 
 <div align="center">
