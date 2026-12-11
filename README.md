@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/matrix-banner.png" alt="Shreyas N — Netrunner & Matrix Binary Banner" width="100%" style="border-radius: 10px;" />
+<img src="assets/matrix-banner.png" alt="Shreyas N — Netrunner & Matrix Binary Banner" width="100%" />
 
 <br/><br/>
 
@@ -21,7 +21,7 @@
     <img src="https://img.shields.io/badge/Instagram-111827?style=flat-square&logo=instagram&logoColor=10B981" alt="Instagram" />
   </a>
    
-  <img src="https://komarev.com/ghpvc/?username=ShreyasN707&style=flat-square&color=10B981&labelColor=111827&label=Views" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/ShreyasN707?style=flat-square&color=10B981&labelColor=111827&label=Followers" alt="Followers" />
 </p>
 
 </div>
@@ -32,9 +32,9 @@
 
 Computer science student building backend systems and computer vision pipelines, with a background in video editing and visual pacing. Most of my spare time goes into pairing real-time vision models with fast, reliable APIs.
 
-- **Focus:** Backend architecture, computer vision & deep learning, and video editing
-- **Currently building:** Low-latency CV pipelines and backend services
-- **Offline:** Cutting edits, experimenting with motion, and breaking things locally
+* **Focus:** Backend architecture, computer vision & deep learning, and video editing
+* **Currently building:** Low-latency CV pipelines and backend services
+* **Offline:** Cutting edits, experimenting with motion, and breaking things locally
 
 ---
 
@@ -90,41 +90,14 @@ Computer science student building backend systems and computer vision pipelines,
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=ShreyasN707&show_icons=true&bg_color=0d1117&title_color=10b981&text_color=9ca3af&icon_color=10b981&border_color=21262d&border_radius=6&hide_rank=false" alt="GitHub Stats" height="175" />
-    </td>
-    <td align="center">
-      <img src="https://streak-stats.demolab.com/?user=ShreyasN707&background=0d1117&border=21262d&stroke=21262d&ring=10b981&fire=10b981&currStreakNum=e5e7eb&sideNums=e5e7eb&currStreakLabel=10b981&sideLabels=9ca3af&dates=6b7280&border_radius=6" alt="GitHub Streak" height="175" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyasN707&layout=compact&bg_color=0d1117&title_color=10b981&text_color=9ca3af&border_color=21262d&border_radius=6" alt="Top Languages" />
-
-</div>
-
----
-
-### Activity
+### Contribution Grid
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-emerald.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-emerald.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ShreyasN707/ShreyasN707/output/github-snake-dark.svg" />
 </picture>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyasN707&bg_color=0d1117&color=9ca3af&line=10b981&point=e5e7eb&area=true&area_color=10b981&border_color=21262d&hide_border=false&border_radius=6" alt="Contribution Graph" />
 
 </div>
