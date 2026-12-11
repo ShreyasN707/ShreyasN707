@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="assets/matrix-banner.png?v=2" alt="Shreyas N — Netrunner & Matrix Binary Banner" width="100%" />
-
-<br/><br/>
-
 # Shreyas N
 
 **Backend Engineering · Computer Vision · Visual Storytelling**
@@ -33,7 +29,7 @@
 <table>
   <tr>
     <td width="170" align="center" valign="middle">
-      <img src="assets/binary-avatar.svg" alt="Shreyas N Avatar" width="130" />
+      <img src="assets/matrix-banner.png?v=2" alt="Shreyas N" width="150" />
     </td>
     <td valign="middle">
       AIML student building backend , ML systems and learning DEVOPS , with a background in video editing and visual pacing. Most of my spare time goes into pairing real-time vision models with fast, reliable APIs.
