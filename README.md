@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/matrix-banner.png" alt="Shreyas N Banner" width="100%" style="border-radius: 10px;" />
+<img src="assets/matrix-banner.png" alt="Shreyas N — Netrunner & Matrix Binary Banner" width="100%" style="border-radius: 10px;" />
 
 <br/><br/>
 
@@ -12,15 +12,15 @@
   <a href="https://www.linkedin.com/in/shreyas-naik-44717b332">
     <img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=10B981" alt="LinkedIn" />
   </a>
-  &nbsp;
+   
   <a href="mailto:shreyasnaik81@gmail.com">
     <img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=10B981" alt="Email" />
   </a>
-  &nbsp;
+   
   <a href="https://www.instagram.com/shreyas__n?igsh=MW0yZ2trazV4cXZvYw==">
     <img src="https://img.shields.io/badge/Instagram-111827?style=flat-square&logo=instagram&logoColor=10B981" alt="Instagram" />
   </a>
-  &nbsp;
+   
   <img src="https://komarev.com/ghpvc/?username=ShreyasN707&style=flat-square&color=10B981&labelColor=111827&label=Views" alt="Profile Views" />
 </p>
 
@@ -30,22 +30,11 @@
 
 ### About
 
-<table>
-  <tr>
-    <td width="220" align="center">
-      <img src="assets/matrix-face.png" alt="Shreyas N Binary Matrix Portrait" width="200" style="border-radius: 8px;" />
-    </td>
-    <td>
-      Computer science student building backend systems and computer vision pipelines, with a background in video editing and visual pacing. Most of my spare time goes into pairing real-time vision models with fast, reliable APIs.
-      <br/><br/>
-      <ul>
-        <li><b>Focus:</b> Backend architecture, computer vision & deep learning, and video editing</li>
-        <li><b>Currently building:</b> Low-latency CV pipelines and backend services</li>
-        <li><b>Offline:</b> Cutting edits, experimenting with motion, and breaking things locally</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+Computer science student building backend systems and computer vision pipelines, with a background in video editing and visual pacing. Most of my spare time goes into pairing real-time vision models with fast, reliable APIs.
+
+- **Focus:** Backend architecture, computer vision & deep learning, and video editing
+- **Currently building:** Low-latency CV pipelines and backend services
+- **Offline:** Cutting edits, experimenting with motion, and breaking things locally
 
 ---
 
